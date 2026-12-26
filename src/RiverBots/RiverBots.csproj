@@ -1,0 +1,93 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>8.0</LangVersion>
+    <AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+    <Nullable>disable</Nullable>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <CopyLocalLockFileAssemblies>false</CopyLocalLockFileAssemblies>
+    <DebugType>none</DebugType>
+    <Optimize>true</Optimize>
+    <AssemblyName>RiverBots</AssemblyName>
+    <RootNamespace>RiverBots</RootNamespace>
+    <Version>0.5.0</Version>
+    <Authors>MrRobotoDomoArigato</Authors>
+    <Company>MrRobotoDomoArigato</Company>
+    <Product>River Bots 2</Product>
+    <Copyright>© 2026 MrRobotoDomoArigato</Copyright>
+    <Description>River Bots 2 0.5b — unofficial fan mod that adds AI teammates for players 2-4 in offline local play for River City Girls 2. Not affiliated with or endorsed by WayForward or Arc System Works.</Description>
+    <Deterministic>true</Deterministic>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+    <AssemblyTitle>River Bots 2</AssemblyTitle>
+  </PropertyGroup>
+  <PropertyGroup>
+    <GameManaged Condition="'$(GameManaged)'==''">$(MSBuildThisFileDirectory)../../managed</GameManaged>
+    <Vendor>$(MSBuildThisFileDirectory)../../vendor</Vendor>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="0Harmony">
+      <HintPath>$(Vendor)/0Harmony.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(GameManaged)/Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ScreenManager.Runtime">
+      <HintPath>$(GameManaged)/ScreenManager.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Singleton.Runtime">
+      <HintPath>$(GameManaged)/Singleton.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="NewAssembly">
+      <HintPath>$(GameManaged)/NewAssembly.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="bolt">
+      <HintPath>$(GameManaged)/bolt.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="bolt.user">
+      <HintPath>$(GameManaged)/bolt.user.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Rewired_Core">
+      <HintPath>$(GameManaged)/Rewired_Core.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="ResourceMap.Runtime">
+      <HintPath>$(GameManaged)/ResourceMap.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="NFSM.Runtime">
+      <HintPath>$(GameManaged)/NFSM.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine">
+      <HintPath>$(GameManaged)/UnityEngine.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(GameManaged)/UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.IMGUIModule">
+      <HintPath>$(GameManaged)/UnityEngine.IMGUIModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.InputLegacyModule">
+      <HintPath>$(GameManaged)/UnityEngine.InputLegacyModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.SharedInternalsModule">
+      <HintPath>$(GameManaged)/UnityEngine.SharedInternalsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.TextRenderingModule">
+      <HintPath>$(GameManaged)/UnityEngine.TextRenderingModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>
